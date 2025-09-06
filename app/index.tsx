@@ -214,7 +214,10 @@ export default function App(): JSX.Element {
     <SafeAreaView style={[styles.screen, { backgroundColor: C.bg }]}>
       {/* Header */}
       <View className=" h-12 w-full flex-row items-center justify-between p-4 ">
-        <View className="h-10 w-10 rounded-full bg-blue-500">11</View>
+        <Pressable onPress={() => router.push('/profile')}>
+          <View className="h-10 w-10 rounded-full bg-blue-500">11</View>
+        </Pressable>
+
         <Pressable onPress={() => router.push('/profile')}>
           <View className="h-10 w-10 rounded-full bg-blue-500">11</View>
         </Pressable>
